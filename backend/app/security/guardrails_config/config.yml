@@ -1,0 +1,10 @@
+# NeMo Guardrails Configuration
+models:
+  - type: main
+    engine: ollama
+    model: qwen2.5:7b-instruct-q4_K_M
+
+rails:
+  input:
+    flows:
+      - check disallowed topics
