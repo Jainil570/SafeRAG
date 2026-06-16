@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and logs
+.pytest_cache/
+.eslintcache
+logs/
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Node dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vector database data
+chroma_data/
+
+# Upload folders
+uploads/
+test_uploads/
+
+# Security reports / test artifacts
+promptfoo_report.json
+.promptfoo/
+
+# OS metadata
+.DS_Store
+Thumbs.db

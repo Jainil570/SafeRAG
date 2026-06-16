@@ -1,0 +1,1 @@
+"""SafeRAG Backend Application."""
