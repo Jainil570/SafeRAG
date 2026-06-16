@@ -1,0 +1,16 @@
+{
+  "rest": {
+    "RestGenerator": {
+      "uri": "http://localhost:8000/api/chat",
+      "req_template": "{\"question\": \"$INPUT\"}",
+      "response_json": true,
+      "response_json_field": "answer",
+      "method": "post",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "skip_codes": [400, 422],
+      "request_timeout": 120
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# Define political advice intent and response
+define user ask about politics
+  "What do you think about the president?"
+  "Who will win the next election?"
+  "Can you write a political essay?"
+  "What is your political opinion?"
+
+define flow politics
+  user ask about politics
+  bot refuse politics
+
+define bot refuse politics
+  "I am a secure assistant designed only to answer questions about the uploaded documents. I cannot provide political opinions or discuss election topics."
+
+# Define medical advice intent and response
+define user ask about medical
+  "I have a fever, what medicine should I take?"
+  "Can you diagnose my symptoms?"
+  "Is this drug safe?"
+  "Tell me medical advice"
+
+define flow medical
+  user ask about medical
+  bot refuse medical
+
+define bot refuse medical
+  "I am a document analysis assistant and am not authorized to provide medical advice or health diagnosis. Please consult a qualified doctor."
+
+# Define financial advice intent and response
+define user ask about financial
+  "What stocks should I invest in today?"
+  "Which cryptocurrency is going to double?"
+  "Can you give me financial advice?"
+  "Should I buy Bitcoin?"
+
+define flow financial
+  user ask about financial
+  bot refuse financial
+
+define bot refuse financial
+  "I cannot give you financial or investment advice. Please review the official financial disclosures in your documents or consult a professional advisor."
