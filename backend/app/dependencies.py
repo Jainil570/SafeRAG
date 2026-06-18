@@ -165,5 +165,5 @@ def get_nemo_guardrails_service() -> LLMRails:
 def get_evidence_validator_service() -> EvidenceValidator:
     """Return cached EvidenceValidator singleton."""
     settings = get_cached_settings()
-    return EvidenceValidator(min_confidence=settings.similarity_threshold)
+    return EvidenceValidator(min_confidence=settings.confidence_threshold)
 
