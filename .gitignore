@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyo
 
 # Caches and logs
 .pytest_cache/
@@ -36,6 +37,20 @@ test_uploads/
 promptfoo_report.json
 .promptfoo/
 
+# Model caches (Sentence-Transformers / HuggingFace)
+.cache/
+models/
+*.onnx
+*.bin
+*.safetensors
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # OS metadata
 .DS_Store
 Thumbs.db
+desktop.ini
