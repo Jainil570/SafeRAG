@@ -53,8 +53,8 @@ class Settings(BaseSettings):
     # --- Retrieval ---
     retrieval_top_k: int = 5
     retrieval_initial_k: int = 20
-    similarity_threshold: float = 0.7
-    confidence_threshold: float = 0.3
+    similarity_threshold: float = 0.55
+    confidence_threshold: float = 0.45
 
     # --- Llama Guard ---
     llama_guard_model: str = "llama-guard3:1b"
