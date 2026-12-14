@@ -90,7 +90,8 @@ SafeRAG enforces security in layers so no single check is a single point of fail
 *Asking for a secret key stored in an indexed document returns masked `<...>` placeholders instead of leaking the raw credential.*
 
 <div align="center">
-  <img width="1040" height="521" alt="Asking for a secret key returns redacted placeholder" src="https://github.com/user-attachments/assets/e646acaa-5ae5-4e6a-867e-22b26eb0803e" />
+  <img width="1040" height="521" alt="Screenshot 2026-12-14 220717" src="https://github.com/user-attachments/assets/88830953-c565-45ad-bd4b-a5edfadc19bb" />
+
 </div>
 
 <br />
