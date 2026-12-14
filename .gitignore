@@ -33,6 +33,9 @@ chroma_data/
 uploads/
 test_uploads/
 
+# Local demo fixtures
+/demo/
+
 # Security reports / test artifacts
 promptfoo_report.json
 .promptfoo/
