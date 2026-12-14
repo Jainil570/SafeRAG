@@ -39,6 +39,9 @@ graph TD
     LlamaGuardOutput -->|15. Secure SSE Stream| User
 ```
 
+<img width="1562" height="1027" alt="image" src="https://github.com/user-attachments/assets/aba3a699-55e5-4e6a-867e-22b26eb0803e" />
+
+
 ---
 
 ## 🔄 Sequence Flow Diagram
