@@ -108,6 +108,10 @@ sequenceDiagram
 | **Elevation of Privilege**| Injection payload escaping prompt boundaries and gaining execution rights on host. | **XML Prompt Isolator**: Wraps retrieved document context inside strictly structured XML tags, separating user inputs from instructions. |
 
 ---
+<img width="1040" height="521" alt="image" src="https://github.com/user-attachments/assets/e646acaa-5ae5-488b-8712-676727341738" />
+<img width="395" height="420" alt="image" src="https://github.com/user-attachments/assets/dadc7642-2b7d-44ff-b965-442113293c9a" />
+
+---
 
 ## ⚙️ Quickstart Guide
 
